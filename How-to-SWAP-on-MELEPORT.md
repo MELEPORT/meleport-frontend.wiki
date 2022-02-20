@@ -61,6 +61,17 @@ Step 9. And now, the text "READY TO SWAP" in grren will appear to inform that yo
 <br /><br />
 Now I will choose SWAP to DOTA's NFT with the same price 1 MeP: It's Scarlet_Oak by Click "SWAP" button on it.
 <img width="1336" alt="image" src="https://user-images.githubusercontent.com/97532619/154838074-b5733d85-84b4-499e-9be8-4a152088e800.png">
+<br />
+.........................................................
+<br />
+NOW veronica_user.test owned "Scarlet_Oak" NFT in DOTA game
+<img width="1650" alt="image" src="https://user-images.githubusercontent.com/97532619/154839008-61a81c46-aca2-445d-9fe1-4e96c64184a0.png">
+<br />
+AND xenia_user.testnet owned "Karambit" NFT in CSGO game
+<img width="1650" alt="image" src="https://user-images.githubusercontent.com/97532619/154839078-593a5d9f-7d8e-4c9b-9597-f5ae7c62b206.png">
+<br />
+.........................................................
+<br />
 
 
 
