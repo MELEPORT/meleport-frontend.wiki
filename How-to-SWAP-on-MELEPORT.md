@@ -34,11 +34,11 @@ Then, click "OK" button.
 Step 3. Now your NFT has been successfully minted.
 <img width="1229" alt="image" src="https://user-images.githubusercontent.com/97532619/154837071-76daf678-703f-4161-9342-e3f6fdf6d3ab.png">
 <br /><br />
-Step 4. Click $ Button to list the price you want and authorize the Market to be able to exchange NFTs on your behalf when your selling conditions are met.
-<img width="1228" alt="image" src="https://user-images.githubusercontent.com/97532619/154837127-b29abf29-8548-42c8-8fa4-18de0c408ebf.png">
-<br /><br />
-Step 5. Please make sure your storage deposit is enough, if not, click "Storage Deposit" button to deposit 0.01 NEAR.
+Step 4. Please make sure your storage deposit is enough, if not, click "Storage Deposit" button to deposit 0.01 NEAR.
 <img width="1449" alt="image" src="https://user-images.githubusercontent.com/97532619/154837391-e025be47-5216-496b-9d4b-3387151708d4.png">
+<br /><br />
+Step 5. Click $ Button to list the price you want and authorize the Market to be able to exchange NFTs on your behalf when your selling conditions are met.
+<img width="1228" alt="image" src="https://user-images.githubusercontent.com/97532619/154837127-b29abf29-8548-42c8-8fa4-18de0c408ebf.png">
 <br /><br />
 Step 6. Select the MeP token and the price you want to swap with other NFT tokens of the same value. Then, click "OK" button.
 <img width="578" alt="image" src="https://user-images.githubusercontent.com/97532619/154837259-30dcc772-553e-41f5-ad28-65e715ace6b3.png">
