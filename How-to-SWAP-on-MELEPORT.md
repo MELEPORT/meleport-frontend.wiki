@@ -1,5 +1,4 @@
 
-How to SWAP on MELEPORT:
 <br />
 Step by Step:
 <br />
