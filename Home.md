@@ -29,8 +29,20 @@ Then, click "OK" button.
 4. Click $ Button to list the price you want and authorize the Market to be able to exchange NFTs on your behalf when your selling conditions are met.
 <img width="1228" alt="image" src="https://user-images.githubusercontent.com/97532619/154837127-b29abf29-8548-42c8-8fa4-18de0c408ebf.png">
 <br /><br />
-5. Select the MeP token and the price you want to swap with other NFT tokens of the same value.
+5. Please make sure your storage deposit is enough, if not, click "Storage Deposit" button to deposit 0.01 NEAR.
+<img width="1449" alt="image" src="https://user-images.githubusercontent.com/97532619/154837391-e025be47-5216-496b-9d4b-3387151708d4.png">
+<br /><br />
+6. Select the MeP token and the price you want to swap with other NFT tokens of the same value. Then, click "OK" button.
 <img width="578" alt="image" src="https://user-images.githubusercontent.com/97532619/154837259-30dcc772-553e-41f5-ad28-65e715ace6b3.png">
+<br /><br />
+7. In Market Place tab
+<img width="743" alt="image" src="https://user-images.githubusercontent.com/97532619/154837568-1ae44f57-9206-4388-b4cb-a7881693c5f3.png">
+Scroll down and choose the game that you own NFT in "Select your Game" combo box.
+<img width="733" alt="image" src="https://user-images.githubusercontent.com/97532619/154837652-f4e3c411-311a-485f-b193-75a432f57b97.png">
+
+8. Click "Select to Swap" button to select the NFT you want to SWAP.
+<img width="733" alt="image" src="https://user-images.githubusercontent.com/97532619/154837709-3a688213-1fc3-4dbf-9780-0409f2f7e67f.png">
+
 
 
 
