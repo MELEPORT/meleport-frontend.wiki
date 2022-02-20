@@ -23,12 +23,14 @@ Media: Your NFT's Media.
 Then, click "OK" button.
 <img width="1648" alt="image" src="https://user-images.githubusercontent.com/97532619/154836919-00ee3822-ac97-41f9-add9-230a533a91c5.png">
 <br /><br />
-3 Now your NFT has been successfully minted.
+3. Now your NFT has been successfully minted.
 <img width="1229" alt="image" src="https://user-images.githubusercontent.com/97532619/154837071-76daf678-703f-4161-9342-e3f6fdf6d3ab.png">
 <br /><br />
-4 Click $ Button to list the price you want and authorize the Market to be able to exchange NFTs on your behalf when your selling conditions are met.
+4. Click $ Button to list the price you want and authorize the Market to be able to exchange NFTs on your behalf when your selling conditions are met.
 <img width="1228" alt="image" src="https://user-images.githubusercontent.com/97532619/154837127-b29abf29-8548-42c8-8fa4-18de0c408ebf.png">
-
+<br /><br />
+5. Select the MeP token and the price you want to swap with other NFT tokens of the same value.
+<img width="578" alt="image" src="https://user-images.githubusercontent.com/97532619/154837259-30dcc772-553e-41f5-ad28-65e715ace6b3.png">
 
 
 
