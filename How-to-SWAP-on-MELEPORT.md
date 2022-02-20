@@ -65,7 +65,7 @@ Now I will choose SWAP to DOTA's NFT with the same price 1 MeP: It's Scarlet_Oak
 <br />
 .........................................................
 <br />
-NOW veronica_user.test owned "Scarlet_Oak" NFT in DOTA game
+NOW veronica_user.testnet owned "Scarlet_Oak" NFT in DOTA game
 <img width="1650" alt="image" src="https://user-images.githubusercontent.com/97532619/154839008-61a81c46-aca2-445d-9fe1-4e96c64184a0.png">
 <br />
 AND xenia_user.testnet owned "Karambit" NFT in CSGO game
