@@ -45,6 +45,7 @@ Step 5. Click $ Button to list the price you want and authorize the Market to be
 <img width="1228" alt="image" src="https://user-images.githubusercontent.com/97532619/154837127-b29abf29-8548-42c8-8fa4-18de0c408ebf.png">
 <br /><br />
 Step 6. Select the MeP token and the price you want to swap with other NFT tokens of the same value. Then, click "OK" button.
+<br />
 <img width="578" alt="image" src="https://user-images.githubusercontent.com/97532619/154837259-30dcc772-553e-41f5-ad28-65e715ace6b3.png">
 <br /><br />
 Step 7. In Market Place tab
