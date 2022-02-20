@@ -4,9 +4,9 @@ Step by Step:
 <br />
 .........................................................
 <br />
-In this case, veronica_user.testnet will use "Karambit" NFT in CSGO game to SWAP with "Scarlet_Oak" NFT in DOTA game that owned by xenia_user.testnet
+In this case, veronica_user.testnet will use "Karambit" NFT in CSGO game to SWAP with "Scarlet_Oak" NFT in DOTA game that owned by xenia_user.testnet.
 <br />
-xenia_user.testnet NFT before swap
+xenia_user.testnet NFT before swap:
 <img width="1650" alt="image" src="https://user-images.githubusercontent.com/97532619/154838469-05530264-d970-41b5-9454-9abc51ba4e0b.png">
 <br />
 veronica_user.testnet NFT before swap: "Karambit" NFT will be minted in Step 2 below
