@@ -37,6 +37,7 @@ Then, click "OK" button.
 <br /><br />
 7. In Market Place tab
 <img width="743" alt="image" src="https://user-images.githubusercontent.com/97532619/154837568-1ae44f57-9206-4388-b4cb-a7881693c5f3.png">
+<br /><br />
 Scroll down and choose the game that you own NFT in "Select your Game" combo box.
 <img width="733" alt="image" src="https://user-images.githubusercontent.com/97532619/154837652-f4e3c411-311a-485f-b193-75a432f57b97.png">
 
