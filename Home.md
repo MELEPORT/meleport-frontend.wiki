@@ -47,7 +47,7 @@ Scroll down and choose the game that you own NFT in "Select your Game" combo box
 9. And now, the text "READY TO SWAP" in grren will appear to inform that your NFT can be used to SWAP over to another game.
 <img width="1566" alt="image" src="https://user-images.githubusercontent.com/97532619/154837835-0e7a3c3e-d9f6-4666-bb79-3e528c8f3a5b.png">
 <br /><br />
-Now I will choose SWAP to DOTA's NFT with the same price 1 MeP: It's Scarlet_Oak.
+Now I will choose SWAP to DOTA's NFT with the same price 1 MeP: It's Scarlet_Oak by Click "SWAP" button on it.
 <img width="1336" alt="image" src="https://user-images.githubusercontent.com/97532619/154838074-b5733d85-84b4-499e-9be8-4a152088e800.png">
 
 
