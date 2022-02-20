@@ -13,7 +13,7 @@ Step by Step:
 <br />
 2.2 Fill out the following information completely:
 <br />
-Token Id: Your Token Id (must be unique).
+    Token Id: Your Token Id (must be unique).
 <br />
 Title: Your NFT's title.
 <br />
