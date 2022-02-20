@@ -1,5 +1,4 @@
-Welcome to the meleport-frontend wiki!
-<br />
+
 How to SWAP on MELEPORT:
 <br />
 Step by Step:
@@ -20,6 +19,8 @@ Title: Your NFT's title.
 Description: NFT's Description.
 <br />
 Media: Your NFT's Media.
+<br />
+Then, click "OK" button
 <img width="1648" alt="image" src="https://user-images.githubusercontent.com/97532619/154836919-00ee3822-ac97-41f9-add9-230a533a91c5.png">
 <br /><br />
 
